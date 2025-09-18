@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Felix Bett | Portfolio</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+      body {
+          font-family: Arial, sans-serif;
+          line-height: 1.6;
+          background-color: #f4f4f4;
+      }
+
+      .container {
+          width: 85%;
+          margin: 0 auto;
+      }
+
+      nav a.navbar-brand {
+          font-weight: bold;
+          font-size: 1.4rem;
+      }
+
+      .hero {
+          background: linear-gradient(135deg, #0abb21, #5d8a8e);
+          color: #fff;
+          text-align: center;
+          padding: 80px 20px;
+      }
+
+      .hero h1 {
+          font-size: 3rem;
+          font-weight: bold;
+      }
+
+      .hero p {
+          font-size: 1.2rem;
+          margin: 20px 0;
+      }
+
+      #about, #skills, #education, #experience, #contact {
+          padding: 60px 0;
+      }
+
+      h2.section-title {
+          text-align: center;
+          margin-bottom: 30px;
+          font-weight: bold;
+          color: #333;
+      }
+
+      .alert {
+          max-width: 800px;
+          margin: 10px auto;
+          text-align: left;
+      }
+
+      .skill-bar {
+          margin-bottom: 15px;
+      }
+
+      .skill-bar span {
+          font-weight: bold;
+      }
+
+      footer {
+          background-color: #333;
+          color: #fff;
+          text-align: center;
+          padding: 20px;
+      }
+  </style>
+</head>
+<body>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+          <a class="navbar-brand" href="#">Felix Bett</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+              <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+              <ul class="navbar-nav ms-auto">
+                  <li class="nav-item"><a class="nav-link active" href="#about">About</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+              </ul>
+          </div>
+      </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+      <div class="container">
+          <h1>Hello, I'm Felix Bett</h1>
+          <p class="lead">A passionate web developer and problem-solver, dedicated to building functional, creative, and user-friendly digital experiences.</p>
+          <a href="#about" class="btn btn-light btn-lg">Learn More</a>
+      </div>
+  </section>
+
+  <img src="felix.jpeg" alt="Felix Bett Profile Picture" class="img-fluid rounded-circle d-block mx-auto mt-4" style="width: 200px;">
+
+  <!-- About Section -->
+  <section id="about">
+      <div class="container">
+          <h2 class="section-title">About Me</h2>
+          <div class="alert alert-primary">
+              <p>I am <strong>Felix Bett</strong>, a technology enthusiast and web developer with a strong interest in building innovative and accessible digital solutions. 
+              My journey in IT and web development has been shaped by curiosity, creativity, and the desire to solve real-world problems using technology.</p>
+          </div>
+          <div class="alert alert-primary">
+              <p>I enjoy learning and experimenting with new frameworks, collaborating with teams, and transforming ideas into impactful projects. Beyond coding, 
+              I value creativity, leadership, and continuous improvement in everything I do.</p>
+          </div>
+      </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="bg-light">
+      <div class="container">
+          <h2 class="section-title">Skills & Expertise</h2>
+          <div class="alert alert-success">
+              <p><strong>Frontend Development:</strong> HTML5, CSS3, JavaScript, Bootstrap</p>
+              <p><strong>Backend Knowledge:</strong> Django (Python), PHP (basic), REST APIs</p>
+              <p><strong>Other Skills:</strong> Database management (MySQL, SQLite), Git & GitHub, Responsive Design, UI/UX principles</p>
+          </div>
+      </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education">
+      <div class="container">
+          <h2 class="section-title">Education</h2>
+          <div class="alert alert-info">
+              <p><strong>Bachelor of Science in Information Technology</strong><br>
+              University of Eldoret – <em>Ongoing</em></p>
+              <p>Focused on web development, software engineering, and system design.</p>
+          </div>
+      </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="bg-light">
+      <div class="container">
+          <h2 class="section-title">Experience</h2>
+          <div class="alert alert-secondary">
+              <p><strong>Freelance Web Developer</strong> – Designed and built small-scale websites for individuals and student organizations.</p>
+              <p><strong>Team Projects:</strong> Worked on collaborative projects, focusing on responsive design, clean code, and performance optimization.</p>
+              <p><strong>Learning by Doing:</strong> Continuously building projects to strengthen problem-solving and coding skills.</p>
+          </div>
+      </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+      <div class="container text-center">
+          <h2 class="section-title">Contact Me</h2>
+          <p>If you’d like to connect or collaborate, feel free to reach out.</p>
+          <p><a href="tel:+254727999534" class="btn btn-secondary">📞 Call Me</a></p>
+          <p><a href="mailto:kipngetichf070@gmail.com" class="btn btn-light">✉️ Email Me</a></p>
+      </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+      <p>&copy; 2024 Felix Bett. All rights reserved.</p>
+  </footer>
+</body>
+</html>
